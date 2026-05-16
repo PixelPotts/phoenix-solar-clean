@@ -1,0 +1,47 @@
+[
+  {
+    "id": "solar-panel-cleaning",
+    "title": "Solar Panel Cleaning",
+    "shortTitle": "Panel Cleaning",
+    "description": "Professional cleaning that restores up to 30% of lost energy output. We use purified water and soft-brush techniques safe for all panel types.",
+    "icon": "sun",
+    "features": [
+      "Purified deionized water system",
+      "Soft-brush technique (no scratching)",
+      "Safe for all panel brands",
+      "Before & after efficiency report",
+      "Roof inspection included"
+    ],
+    "slug": "/services/solar-panel-cleaning/"
+  },
+  {
+    "id": "bird-proofing",
+    "title": "Bird Proofing & Critter Guard",
+    "shortTitle": "Bird Proofing",
+    "description": "Keep pigeons, birds, and critters from nesting under your panels. Our mesh guards protect your investment without voiding warranties.",
+    "icon": "shield",
+    "features": [
+      "Galvanized steel mesh guards",
+      "Pigeon nest removal included",
+      "Does not void panel warranty",
+      "10-year material guarantee",
+      "Prevents wire damage"
+    ],
+    "slug": "/services/bird-proofing/"
+  },
+  {
+    "id": "maintenance-plans",
+    "title": "Maintenance Plans",
+    "shortTitle": "Maintenance",
+    "description": "Set-it-and-forget-it plans that keep your panels at peak performance year-round. Save 20% vs. one-time cleanings.",
+    "icon": "calendar",
+    "features": [
+      "Quarterly or bi-annual schedules",
+      "Priority scheduling",
+      "20% savings vs. one-time service",
+      "Free critter inspections",
+      "Annual efficiency report"
+    ],
+    "slug": "/services/maintenance-plans/"
+  }
+]

@@ -1,0 +1,48 @@
+---
+const steps = [
+  {
+    number: 1,
+    title: "Book",
+    description: "Schedule your free estimate online or call us. We'll confirm a time that works for you.",
+  },
+  {
+    number: 2,
+    title: "We Clean",
+    description: "Our certified technicians arrive on time and safely clean every panel using purified water.",
+  },
+  {
+    number: 3,
+    title: "You Save",
+    description: "Enjoy restored panel efficiency and lower energy bills — typically 15-30% more output.",
+  },
+];
+---
+
+<section class="py-16 lg:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14">
+      <h2 class="text-3xl lg:text-4xl font-extrabold text-[#1E293B]">How It Works</h2>
+      <p class="mt-4 text-lg text-[#1E293B]/60 max-w-2xl mx-auto">
+        Getting your solar panels cleaned is simple. Three easy steps to maximum efficiency.
+      </p>
+    </div>
+
+    <div class="relative">
+      <!-- Dotted connecting line (desktop only) -->
+      <div class="hidden lg:block absolute top-16 left-1/2 -translate-x-1/2 w-2/3 border-t-2 border-dashed border-[#F59E0B]/40"></div>
+
+      <div class="grid md:grid-cols-3 gap-10 lg:gap-16">
+        {steps.map((step) => (
+          <div class="relative flex flex-col items-center text-center">
+            <!-- Step number circle -->
+            <div class="relative z-10 w-16 h-16 rounded-full bg-[#F59E0B] text-white flex items-center justify-center text-2xl font-extrabold shadow-lg shadow-amber-500/30 mb-6">
+              {step.number}
+            </div>
+            <h3 class="text-xl font-bold text-[#1E293B] mb-3">{step.title}</h3>
+            <p class="text-[#1E293B]/60 leading-relaxed max-w-xs">{step.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

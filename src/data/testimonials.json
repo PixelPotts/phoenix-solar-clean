@@ -1,0 +1,30 @@
+[
+  {
+    "name": "[Customer Name]",
+    "location": "Scottsdale, AZ",
+    "rating": 5,
+    "text": "[Testimonial about how their energy bill dropped after cleaning. Mention specific percentage improvement.]",
+    "date": "2024-12-15"
+  },
+  {
+    "name": "[Customer Name]",
+    "location": "Gilbert, AZ",
+    "rating": 5,
+    "text": "[Testimonial about bird proofing service. Mention how pigeons were destroying their system and the fix was fast.]",
+    "date": "2025-01-20"
+  },
+  {
+    "name": "[Customer Name]",
+    "location": "Mesa, AZ",
+    "rating": 5,
+    "text": "[Testimonial about maintenance plan. Mention set-it-and-forget-it convenience and consistent output.]",
+    "date": "2025-02-10"
+  },
+  {
+    "name": "[Customer Name]",
+    "location": "Chandler, AZ",
+    "rating": 5,
+    "text": "[Testimonial about professionalism and punctuality. Mention before/after photos they received.]",
+    "date": "2025-03-05"
+  }
+]

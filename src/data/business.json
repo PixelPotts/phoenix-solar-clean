@@ -1,0 +1,31 @@
+{
+  "name": "Desert Sun Solar Care",
+  "phone": "(602) 555-0123",
+  "email": "info@desertsunsolarcare.com",
+  "address": {
+    "street": "4521 E McDowell Rd",
+    "city": "Phoenix",
+    "state": "AZ",
+    "zip": "85008"
+  },
+  "hours": {
+    "weekdays": "6:00 AM - 6:00 PM",
+    "saturday": "7:00 AM - 4:00 PM",
+    "sunday": "Closed"
+  },
+  "social": {
+    "google": "https://g.page/desert-sun-solar-care",
+    "facebook": "https://facebook.com/desertsunsolarcare",
+    "instagram": "https://instagram.com/desertsunsolarcare",
+    "yelp": "https://yelp.com/biz/desert-sun-solar-care-phoenix"
+  },
+  "stats": {
+    "panelsCleaned": "50,000+",
+    "yearsInBusiness": "8+",
+    "googleRating": "4.9",
+    "reviewCount": "200+"
+  },
+  "calcom": "https://cal.com/desertsunsolarcare/cleaning",
+  "gtmId": "GTM-XXXXXXX",
+  "ga4Id": "G-XXXXXXXXXX"
+}
