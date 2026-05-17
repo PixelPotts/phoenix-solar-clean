@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import TrustBar from '@/components/TrustBar.astro';
+import QuoteForm from '@/components/QuoteForm.astro';
+import business from '@/data/business.json';
+
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Solar Panel Cleaning in Mesa, AZ",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Desert Sun Solar Care"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Mesa",
+    "containedInPlace": { "@type": "State", "name": "Arizona" }
+  }
+});
+---
+<BaseLayout
+  title="Solar Panel Cleaning in Mesa, AZ | Desert Sun Solar Care"
+  description="Affordable solar panel cleaning in Mesa, AZ. Professional service that boosts your panel efficiency by up to 30%."
+  schema={schema}
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Solar Panel Cleaning in Mesa, AZ</h1>
+      <p class="text-xl text-gray-600 mb-8">Mesa is one of Arizona's fastest-growing solar markets. With large residential developments and strong sun exposure, keeping panels clean is essential. Our Mesa team handles everything from single-story residential to large commercial arrays, delivering measurable efficiency improvements every time.</p>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-3">Areas We Cover in Mesa</h2>
+        <p class="text-gray-600 mb-2">From Downtown Mesa to Superstition Springs, Red Mountain to East Mesa</p>
+        <p class="text-sm text-gray-500">Zip codes served: 85201, 85202, 85203, 85204, 85205, 85206, 85207, 85208, 85209, 85210, 85212, 85213, 85215</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Our Mesa Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <a href="/services/solar-panel-cleaning/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Panel Cleaning</h3>
+          <p class="text-sm text-gray-600">Professional cleaning for Mesa homes</p>
+        </a>
+        <a href="/services/bird-proofing/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Bird Proofing</h3>
+          <p class="text-sm text-gray-600">Pigeon guard installation in Mesa</p>
+        </a>
+        <a href="/services/maintenance-plans/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Maintenance Plans</h3>
+          <p class="text-sm text-gray-600">Scheduled service for Mesa residents</p>
+        </a>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Why Mesa Homeowners Choose Us</h2>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Local crews who know Mesa neighborhoods</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Same-day or next-day availability</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Licensed, bonded & insured</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>4.9★ Google rating from Mesa customers</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Free quotes with no obligation</span></li>
+      </ul>
+    </div>
+  </section>
+  <TrustBar />
+  <QuoteForm heading="Get a Free Quote in Mesa" />
+  <CTASection />
+</BaseLayout>

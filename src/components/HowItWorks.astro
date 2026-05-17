@@ -1,48 +1,26 @@
 ---
 const steps = [
-  {
-    number: 1,
-    title: "Book",
-    description: "Schedule your free estimate online or call us. We'll confirm a time that works for you.",
-  },
-  {
-    number: 2,
-    title: "We Clean",
-    description: "Our certified technicians arrive on time and safely clean every panel using purified water.",
-  },
-  {
-    number: 3,
-    title: "You Save",
-    description: "Enjoy restored panel efficiency and lower energy bills — typically 15-30% more output.",
-  },
+  { number: "1", title: "Book", description: "Schedule online or call us. Pick a date that works for you." },
+  { number: "2", title: "We Clean", description: "Our crew arrives on time with professional equipment. Done in under an hour." },
+  { number: "3", title: "You Save", description: "See immediate energy gains. Most customers save 20-30% on production." }
 ];
 ---
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-dark mb-12">How It Works</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+      <!-- Connection line (desktop only) -->
+      <div class="hidden md:block absolute top-12 left-[20%] right-[20%] h-0.5 border-t-2 border-dashed border-primary/30"></div>
 
-<section class="py-16 lg:py-24 bg-white">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-14">
-      <h2 class="text-3xl lg:text-4xl font-extrabold text-[#1E293B]">How It Works</h2>
-      <p class="mt-4 text-lg text-[#1E293B]/60 max-w-2xl mx-auto">
-        Getting your solar panels cleaned is simple. Three easy steps to maximum efficiency.
-      </p>
-    </div>
-
-    <div class="relative">
-      <!-- Dotted connecting line (desktop only) -->
-      <div class="hidden lg:block absolute top-16 left-1/2 -translate-x-1/2 w-2/3 border-t-2 border-dashed border-[#F59E0B]/40"></div>
-
-      <div class="grid md:grid-cols-3 gap-10 lg:gap-16">
-        {steps.map((step) => (
-          <div class="relative flex flex-col items-center text-center">
-            <!-- Step number circle -->
-            <div class="relative z-10 w-16 h-16 rounded-full bg-[#F59E0B] text-white flex items-center justify-center text-2xl font-extrabold shadow-lg shadow-amber-500/30 mb-6">
-              {step.number}
-            </div>
-            <h3 class="text-xl font-bold text-[#1E293B] mb-3">{step.title}</h3>
-            <p class="text-[#1E293B]/60 leading-relaxed max-w-xs">{step.description}</p>
+      {steps.map(step => (
+        <div class="text-center relative">
+          <div class="w-16 h-16 bg-primary text-dark font-bold text-2xl rounded-full flex items-center justify-center mx-auto mb-4 relative z-10 shadow-lg shadow-primary/20">
+            {step.number}
           </div>
-        ))}
-      </div>
+          <h3 class="text-xl font-bold text-dark mb-2">{step.title}</h3>
+          <p class="text-gray-600">{step.description}</p>
+        </div>
+      ))}
     </div>
   </div>
 </section>

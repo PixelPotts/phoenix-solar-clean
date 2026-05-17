@@ -1,0 +1,63 @@
+---
+import business from '@/data/business.json';
+
+interface Props {
+  formAction?: string;
+  heading?: string;
+}
+
+const { formAction = "https://submit-form.com/PLACEHOLDER", heading = "Get Your Free Quote" } = Astro.props;
+---
+<section class="py-16 bg-gray-50" id="quote-form">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center text-dark mb-8">{heading}</h2>
+    <form action={formAction} method="POST" class="bg-white rounded-xl shadow-lg p-6 md:p-8 space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-dark mb-1">Name *</label>
+          <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="John Smith" />
+        </div>
+        <div>
+          <label for="phone" class="block text-sm font-medium text-dark mb-1">Phone *</label>
+          <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="(602) 555-0000" />
+        </div>
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium text-dark mb-1">Email *</label>
+        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="john@example.com" />
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <label for="panels" class="block text-sm font-medium text-dark mb-1">Number of Panels</label>
+          <select id="panels" name="panels" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors">
+            <option value="">Select...</option>
+            <option value="1-10">1-10 panels</option>
+            <option value="11-20">11-20 panels</option>
+            <option value="21-30">21-30 panels</option>
+            <option value="31-40">31-40 panels</option>
+            <option value="40+">40+ panels</option>
+            <option value="unknown">Not sure</option>
+          </select>
+        </div>
+        <div>
+          <label for="date" class="block text-sm font-medium text-dark mb-1">Preferred Date</label>
+          <input type="date" id="date" name="preferred_date" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" />
+        </div>
+      </div>
+      <div>
+        <label for="address" class="block text-sm font-medium text-dark mb-1">Address (optional)</label>
+        <input type="text" id="address" name="address" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="123 Main St, Phoenix, AZ" />
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium text-dark mb-1">Message (optional)</label>
+        <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors resize-none" placeholder="Anything else we should know?"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-dark font-bold py-4 rounded-lg text-lg transition-colors shadow-lg shadow-primary/20">
+        Get My Free Quote
+      </button>
+    </form>
+    <p class="text-center text-gray-500 text-sm mt-4">
+      Or call us directly: <a href={`tel:${business.phone.replace(/[^\d+]/g, '')}`} class="text-primary font-semibold hover:underline">{business.phone}</a>
+    </p>
+  </div>
+</section>

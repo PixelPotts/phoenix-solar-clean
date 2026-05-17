@@ -1,0 +1,56 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import services from '@/data/services.json';
+
+const service = services.find(s => s.id === 'bird-proofing')!;
+---
+<BaseLayout
+  title="Solar Panel Bird Proofing Phoenix | Pigeon Guard Installation"
+  description="Stop pigeons nesting under your solar panels. Professional bird proofing and critter guards in Phoenix. Doesn't void warranty. 10-year guarantee."
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Bird Proofing & Critter Guard</h1>
+      <p class="text-xl text-gray-600 mb-8">{service.description}</p>
+
+      <div class="bg-red-50 border border-red-200 rounded-xl p-6 mb-8">
+        <h2 class="text-xl font-bold text-red-800 mb-2">The Pigeon Problem</h2>
+        <p class="text-red-700">Pigeons love nesting under solar panels — the shade and warmth create a perfect habitat. Their droppings are acidic and damage panels, wiring, and your roof. Left unchecked, pigeon nests can cause thousands in damage and void your panel warranty through water intrusion.</p>
+      </div>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-4">What's Included</h2>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          {service.features.map(f => (
+            <li class="flex items-center gap-2 text-gray-700">
+              <svg class="w-5 h-5 text-accent shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              {f}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">How Our Bird Guard Works</h2>
+      <p class="text-gray-600 mb-4">We install a galvanized steel mesh barrier around the entire perimeter of your solar array. The mesh clips attach to the panels using non-invasive fasteners — no drilling into your panels or roof.</p>
+      <p class="text-gray-600 mb-4">Before installation, we remove all existing nests, droppings, and debris from under your panels. Then we clean the panels and install the guard system. The result: a clean, protected array that pigeons can't access.</p>
+
+      <h2 class="text-2xl font-bold text-dark mb-4 mt-8">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <details class="bg-gray-50 rounded-lg p-4">
+          <summary class="font-medium text-dark cursor-pointer">Does bird proofing void my solar panel warranty?</summary>
+          <p class="text-gray-600 mt-2">No. Our clip-based system attaches without penetrating panels or your roof. Your warranty stays fully intact.</p>
+        </details>
+        <details class="bg-gray-50 rounded-lg p-4">
+          <summary class="font-medium text-dark cursor-pointer">How long does installation take?</summary>
+          <p class="text-gray-600 mt-2">Most residential installations take 2-4 hours depending on system size and roof access.</p>
+        </details>
+        <details class="bg-gray-50 rounded-lg p-4">
+          <summary class="font-medium text-dark cursor-pointer">What about squirrels and other critters?</summary>
+          <p class="text-gray-600 mt-2">Our mesh system blocks all animals — pigeons, doves, squirrels, rats, and other critters that might try to nest under your panels.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <CTASection headline="Protect Your Solar Investment" subtext="Free inspection and quote. Most installations completed same-day." />
+</BaseLayout>

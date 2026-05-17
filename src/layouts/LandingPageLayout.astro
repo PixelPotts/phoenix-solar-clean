@@ -1,0 +1,73 @@
+---
+import business from '@/data/business.json';
+
+interface Props {
+  title: string;
+  description: string;
+  ogImage?: string;
+  schema?: string;
+}
+
+const { title, description, ogImage = '/og-default.jpg', schema } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalURL} />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  {schema && <script type="application/ld+json" set:html={schema} />}
+
+  <script set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${business.gtmId}');`} />
+
+  <style is:global>
+    @import '../styles/global.css';
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${business.gtmId}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Minimal header for landing pages -->
+  <header class="bg-dark py-4">
+    <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+      <a href="/" class="text-white font-bold text-xl flex items-center gap-2">
+        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        Desert Sun Solar Care
+      </a>
+      <a href={`tel:${business.phone.replace(/[^\d+]/g, '')}`} class="text-white font-bold text-lg hover:text-primary transition-colors">
+        {business.phone}
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <slot />
+  </main>
+
+  <!-- Minimal footer for landing pages -->
+  <footer class="bg-dark text-white py-6 text-center text-sm">
+    <p>© {new Date().getFullYear()} {business.name}. Licensed, Bonded & Insured.</p>
+    <a href={`tel:${business.phone.replace(/[^\d+]/g, '')}`} class="text-primary font-bold text-lg mt-2 inline-block">{business.phone}</a>
+  </footer>
+</body>
+</html>

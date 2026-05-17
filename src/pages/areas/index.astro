@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import areas from '@/data/areas.json';
+---
+<BaseLayout
+  title="Service Areas | Solar Panel Cleaning Phoenix Metro"
+  description="Desert Sun Solar Care serves the entire Phoenix metro area. Solar panel cleaning in Phoenix, Scottsdale, Mesa, Chandler, Gilbert, Tempe, and more."
+>
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark text-center mb-4">Service Areas</h1>
+      <p class="text-center text-gray-600 text-lg mb-12">Professional solar panel cleaning across the Phoenix metro area.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {areas.map(area => (
+          <a href={`/areas/${area.slug}/`} class="group bg-white rounded-xl border border-gray-100 p-6 hover:border-primary hover:shadow-lg transition-all">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <h2 class="text-xl font-bold text-dark group-hover:text-primary transition-colors">{area.name}, AZ</h2>
+            </div>
+            <p class="text-gray-600 text-sm mb-3">{area.content.substring(0, 120)}...</p>
+            <span class="text-primary font-semibold text-sm">Learn More →</span>
+          </a>
+        ))}
+      </div>
+
+      <div class="mt-12 bg-light rounded-xl p-8 border border-amber-100 text-center">
+        <h2 class="text-2xl font-bold text-dark mb-3">Don't See Your City?</h2>
+        <p class="text-gray-600 mb-4">We also serve Glendale, Peoria, Surprise, Goodyear, Avondale, and other Phoenix metro communities. Contact us to confirm service in your area.</p>
+        <a href="/contact/" class="inline-block bg-primary hover:bg-primary-dark text-dark font-bold px-6 py-3 rounded-lg transition-colors">Contact Us</a>
+      </div>
+    </div>
+  </section>
+  <CTASection />
+</BaseLayout>

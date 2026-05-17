@@ -1,0 +1,37 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+---
+<BaseLayout
+  title="Before & After Gallery | Desert Sun Solar Care Phoenix"
+  description="See real before and after results from our solar panel cleaning service in Phoenix. Dramatic difference in panel appearance and energy output."
+>
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark text-center mb-4">Before & After Gallery</h1>
+      <p class="text-center text-gray-600 text-lg mb-12">Real results from real Phoenix homes. See the difference professional cleaning makes.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {[1,2,3,4,5,6].map(i => (
+          <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+            <div class="grid grid-cols-2">
+              <div class="aspect-square bg-gray-200 flex items-center justify-center text-gray-400 text-xs p-2 relative">
+                [Before]
+                <span class="absolute bottom-1 left-1 bg-red-500 text-white text-[10px] px-1.5 py-0.5 rounded">Before</span>
+              </div>
+              <div class="aspect-square bg-sky-50 flex items-center justify-center text-sky-400 text-xs p-2 relative">
+                [After]
+                <span class="absolute bottom-1 left-1 bg-accent text-white text-[10px] px-1.5 py-0.5 rounded">After</span>
+              </div>
+            </div>
+            <div class="p-4">
+              <p class="font-semibold text-dark text-sm">[Location - City, AZ]</p>
+              <p class="text-gray-500 text-xs">[X] panels • [Type] roof • [Result: X% improvement]</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <CTASection headline="Want Results Like These?" subtext="Get a free quote and see what clean panels can do for your energy bill." />
+</BaseLayout>

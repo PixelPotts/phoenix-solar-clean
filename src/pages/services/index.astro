@@ -1,0 +1,43 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ServiceCard from '@/components/ServiceCard.astro';
+import CTASection from '@/components/CTASection.astro';
+import services from '@/data/services.json';
+---
+<BaseLayout
+  title="Solar Panel Services Phoenix | Cleaning, Bird Proofing, Maintenance"
+  description="Professional solar panel services in Phoenix AZ. Panel cleaning, bird proofing, critter guards, and maintenance plans. Licensed & insured."
+>
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark text-center mb-4">Our Services</h1>
+      <p class="text-center text-gray-600 text-lg mb-12 max-w-2xl mx-auto">Complete solar panel care for Phoenix homes and businesses. From cleaning to critter protection, we keep your investment performing at its best.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {services.map(service => (
+          <ServiceCard title={service.title} description={service.description} icon={service.icon} link={service.slug} />
+        ))}
+      </div>
+
+      <!-- Why maintenance matters -->
+      <div class="mt-16 bg-light rounded-xl p-8 border border-amber-100">
+        <h2 class="text-2xl font-bold text-dark mb-4 text-center">Why Solar Panel Maintenance Matters</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+          <div>
+            <div class="text-3xl font-bold text-primary mb-2">30%</div>
+            <p class="text-gray-600">Energy loss from dirty panels in Arizona's dusty climate</p>
+          </div>
+          <div>
+            <div class="text-3xl font-bold text-primary mb-2">$500+</div>
+            <p class="text-gray-600">Average annual savings with regular panel cleaning</p>
+          </div>
+          <div>
+            <div class="text-3xl font-bold text-primary mb-2">25yr</div>
+            <p class="text-gray-600">Extended panel life with proper maintenance</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <CTASection />
+</BaseLayout>

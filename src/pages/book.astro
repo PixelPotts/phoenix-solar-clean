@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import business from '@/data/business.json';
+---
+<BaseLayout
+  title="Book Solar Panel Cleaning Online | Desert Sun Solar Care"
+  description="Book your solar panel cleaning appointment online. Choose a date and time that works for you. Serving the entire Phoenix metro area."
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-4">Book Your Cleaning</h1>
+      <p class="text-gray-600 text-lg mb-8">Choose a date and time that works for you. We'll confirm within 1 hour.</p>
+
+      <!-- Cal.com embed placeholder -->
+      <div class="bg-gray-50 border border-gray-200 rounded-xl p-12 min-h-[500px] flex items-center justify-center">
+        <div class="text-center">
+          <p class="text-gray-500 mb-4">[Cal.com Booking Widget Embeds Here]</p>
+          <p class="text-sm text-gray-400">Replace with: &lt;cal-inline calLink="desertsunsolarcare/cleaning"&gt;&lt;/cal-inline&gt;</p>
+          <p class="text-sm text-gray-400 mt-2">Add Cal.com embed script to load the widget</p>
+        </div>
+      </div>
+
+      <div class="mt-8 text-gray-600">
+        <p>Prefer to talk to someone? Call us at
+          <a href={`tel:${business.phone.replace(/[^\d+]/g, '')}`} class="text-primary font-semibold hover:underline">{business.phone}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

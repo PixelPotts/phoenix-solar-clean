@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import TrustBar from '@/components/TrustBar.astro';
+import QuoteForm from '@/components/QuoteForm.astro';
+import business from '@/data/business.json';
+
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Solar Panel Cleaning in Tempe, AZ",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Desert Sun Solar Care"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Tempe",
+    "containedInPlace": { "@type": "State", "name": "Arizona" }
+  }
+});
+---
+<BaseLayout
+  title="Solar Panel Cleaning in Tempe, AZ | Desert Sun Solar Care"
+  description="Solar panel cleaning in Tempe, AZ. Fast, professional service for homes and businesses near ASU and beyond."
+  schema={schema}
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Solar Panel Cleaning in Tempe, AZ</h1>
+      <p class="text-xl text-gray-600 mb-8">Tempe's mix of residential homes, ASU properties, and commercial buildings means diverse solar needs. Whether you have a small residential array or manage a multi-building commercial installation, our Tempe team provides efficient, professional cleaning that maximizes your solar investment.</p>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-3">Areas We Cover in Tempe</h2>
+        <p class="text-gray-600 mb-2">From Tempe Town Lake to ASU campus, South Tempe to the Buttes</p>
+        <p class="text-sm text-gray-500">Zip codes served: 85281, 85282, 85283, 85284</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Our Tempe Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <a href="/services/solar-panel-cleaning/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Panel Cleaning</h3>
+          <p class="text-sm text-gray-600">Professional cleaning for Tempe homes</p>
+        </a>
+        <a href="/services/bird-proofing/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Bird Proofing</h3>
+          <p class="text-sm text-gray-600">Pigeon guard installation in Tempe</p>
+        </a>
+        <a href="/services/maintenance-plans/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Maintenance Plans</h3>
+          <p class="text-sm text-gray-600">Scheduled service for Tempe residents</p>
+        </a>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Why Tempe Homeowners Choose Us</h2>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Local crews who know Tempe neighborhoods</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Same-day or next-day availability</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Licensed, bonded & insured</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>4.9★ Google rating from Tempe customers</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Free quotes with no obligation</span></li>
+      </ul>
+    </div>
+  </section>
+  <TrustBar />
+  <QuoteForm heading="Get a Free Quote in Tempe" />
+  <CTASection />
+</BaseLayout>

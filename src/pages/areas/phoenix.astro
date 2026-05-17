@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import TrustBar from '@/components/TrustBar.astro';
+import QuoteForm from '@/components/QuoteForm.astro';
+import business from '@/data/business.json';
+
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Solar Panel Cleaning in Phoenix, AZ",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Desert Sun Solar Care"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Phoenix",
+    "containedInPlace": { "@type": "State", "name": "Arizona" }
+  }
+});
+---
+<BaseLayout
+  title="Solar Panel Cleaning in Phoenix, AZ | Desert Sun Solar Care"
+  description="Professional solar panel cleaning services in Phoenix. Restore up to 30% lost energy output with Desert Sun Solar Care."
+  schema={schema}
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Solar Panel Cleaning in Phoenix, AZ</h1>
+      <p class="text-xl text-gray-600 mb-8">As the heart of the Valley of the Sun, Phoenix homes and businesses rely heavily on solar energy. With over 300 sunny days per year, dust, pollen, and bird droppings accumulate quickly on panels — reducing output by up to 30%. Our Phoenix crews provide fast, professional cleaning to keep your system running at peak efficiency.</p>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-3">Areas We Cover in Phoenix</h2>
+        <p class="text-gray-600 mb-2">From Camelback Mountain to South Mountain, Arcadia to Ahwatukee</p>
+        <p class="text-sm text-gray-500">Zip codes served: 85001, 85002, 85003, 85004, 85006, 85008, 85012, 85014, 85016, 85018, 85020, 85022, 85024, 85028, 85032, 85034, 85040, 85042, 85044, 85048</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Our Phoenix Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <a href="/services/solar-panel-cleaning/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Panel Cleaning</h3>
+          <p class="text-sm text-gray-600">Professional cleaning for Phoenix homes</p>
+        </a>
+        <a href="/services/bird-proofing/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Bird Proofing</h3>
+          <p class="text-sm text-gray-600">Pigeon guard installation in Phoenix</p>
+        </a>
+        <a href="/services/maintenance-plans/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Maintenance Plans</h3>
+          <p class="text-sm text-gray-600">Scheduled service for Phoenix residents</p>
+        </a>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Why Phoenix Homeowners Choose Us</h2>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Local crews who know Phoenix neighborhoods</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Same-day or next-day availability</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Licensed, bonded & insured</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>4.9★ Google rating from Phoenix customers</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Free quotes with no obligation</span></li>
+      </ul>
+    </div>
+  </section>
+  <TrustBar />
+  <QuoteForm heading="Get a Free Quote in Phoenix" />
+  <CTASection />
+</BaseLayout>

@@ -1,0 +1,67 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import services from '@/data/services.json';
+
+const service = services.find(s => s.id === 'maintenance-plans')!;
+---
+<BaseLayout
+  title="Solar Panel Maintenance Plans Phoenix | Save 20% on Cleaning"
+  description="Set-it-and-forget-it solar panel maintenance plans. Quarterly or bi-annual cleaning schedules. Save 20% vs one-time service. Phoenix metro area."
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Maintenance Plans</h1>
+      <p class="text-xl text-gray-600 mb-8">{service.description}</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        <div class="bg-white rounded-xl border border-gray-200 p-6">
+          <h3 class="text-xl font-bold text-dark mb-2">Bi-Annual Plan</h3>
+          <p class="text-gray-500 text-sm mb-4">Cleaning every 6 months</p>
+          <div class="text-3xl font-bold text-dark mb-4">[$ PRICE]<span class="text-base font-normal text-gray-500">/visit</span></div>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 2 professional cleanings/year</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Priority scheduling</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 20% savings vs one-time</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Free critter inspections</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Before/after photos each visit</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-primary p-6 relative">
+          <span class="absolute -top-3 left-4 bg-primary text-dark text-xs font-bold px-3 py-1 rounded-full">BEST VALUE</span>
+          <h3 class="text-xl font-bold text-dark mb-2">Quarterly Plan</h3>
+          <p class="text-gray-500 text-sm mb-4">Cleaning every 3 months</p>
+          <div class="text-3xl font-bold text-dark mb-4">[$ PRICE]<span class="text-base font-normal text-gray-500">/visit</span></div>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 4 professional cleanings/year</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Priority scheduling</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 25% savings vs one-time</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Free critter inspections</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Before/after photos each visit</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Annual efficiency report</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 10% off bird proofing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-4">Why a Maintenance Plan?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+          <div>
+            <div class="text-2xl font-bold text-primary">Set & Forget</div>
+            <p class="text-sm text-gray-600">We schedule automatically. No reminders needed.</p>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-primary">Save Money</div>
+            <p class="text-sm text-gray-600">Up to 25% less than booking one-time cleanings.</p>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-primary">Peak Output</div>
+            <p class="text-sm text-gray-600">Consistent cleaning = consistent energy production.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <CTASection headline="Start Saving Today" subtext="Sign up for a maintenance plan and save up to 25% on every cleaning." />
+</BaseLayout>

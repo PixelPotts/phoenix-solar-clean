@@ -1,0 +1,97 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+---
+<BaseLayout
+  title="Solar Panel Cleaning Pricing | Desert Sun Solar Care Phoenix"
+  description="Transparent solar panel cleaning pricing for Phoenix homes. Starting at $5/panel. No hidden fees. Free quotes available."
+>
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark text-center mb-4">Transparent Pricing</h1>
+      <p class="text-center text-gray-600 text-lg mb-12 max-w-2xl mx-auto">No hidden fees. No surprises. Just honest pricing for professional solar panel cleaning.</p>
+
+      <!-- One-time cleaning -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div class="bg-white rounded-xl border border-gray-200 p-6 text-center">
+          <h3 class="text-lg font-bold text-dark mb-2">Small System</h3>
+          <p class="text-gray-500 text-sm mb-4">1-15 panels</p>
+          <div class="text-4xl font-bold text-dark mb-1">[$ PRICE]</div>
+          <p class="text-gray-500 text-sm mb-6">one-time cleaning</p>
+          <ul class="text-sm text-gray-600 space-y-2 text-left mb-6">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Full panel cleaning</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Roof inspection</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Before/after photos</li>
+          </ul>
+          <a href="/contact/" class="block w-full bg-gray-100 hover:bg-gray-200 text-dark font-semibold py-3 rounded-lg transition-colors">Get Quote</a>
+        </div>
+
+        <div class="bg-white rounded-xl border-2 border-primary p-6 text-center relative">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-dark text-xs font-bold px-3 py-1 rounded-full">MOST POPULAR</span>
+          <h3 class="text-lg font-bold text-dark mb-2">Medium System</h3>
+          <p class="text-gray-500 text-sm mb-4">16-30 panels</p>
+          <div class="text-4xl font-bold text-dark mb-1">[$ PRICE]</div>
+          <p class="text-gray-500 text-sm mb-6">one-time cleaning</p>
+          <ul class="text-sm text-gray-600 space-y-2 text-left mb-6">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Full panel cleaning</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Roof inspection</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Before/after photos</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Efficiency report</li>
+          </ul>
+          <a href="/contact/" class="block w-full bg-primary hover:bg-primary-dark text-dark font-bold py-3 rounded-lg transition-colors">Get Quote</a>
+        </div>
+
+        <div class="bg-white rounded-xl border border-gray-200 p-6 text-center">
+          <h3 class="text-lg font-bold text-dark mb-2">Large System</h3>
+          <p class="text-gray-500 text-sm mb-4">31+ panels</p>
+          <div class="text-4xl font-bold text-dark mb-1">[$ PRICE]</div>
+          <p class="text-gray-500 text-sm mb-6">one-time cleaning</p>
+          <ul class="text-sm text-gray-600 space-y-2 text-left mb-6">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Full panel cleaning</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Roof inspection</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Before/after photos</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Efficiency report</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Priority scheduling</li>
+          </ul>
+          <a href="/contact/" class="block w-full bg-gray-100 hover:bg-gray-200 text-dark font-semibold py-3 rounded-lg transition-colors">Get Quote</a>
+        </div>
+      </div>
+
+      <!-- Maintenance Plans -->
+      <h2 class="text-3xl font-bold text-dark text-center mb-8">Maintenance Plans <span class="text-accent">(Save 20%)</span></h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-12">
+        <div class="bg-light rounded-xl border border-amber-100 p-6">
+          <h3 class="text-xl font-bold text-dark mb-2">Bi-Annual Plan</h3>
+          <p class="text-gray-600 mb-4">2 cleanings per year (recommended minimum)</p>
+          <div class="text-3xl font-bold text-dark mb-1">[$ PRICE]<span class="text-lg font-normal text-gray-500">/cleaning</span></div>
+          <ul class="text-sm text-gray-600 space-y-2 mt-4">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 20% off regular price</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Priority scheduling</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Free critter inspections</li>
+          </ul>
+        </div>
+        <div class="bg-light rounded-xl border border-amber-100 p-6">
+          <h3 class="text-xl font-bold text-dark mb-2">Quarterly Plan</h3>
+          <p class="text-gray-600 mb-4">4 cleanings per year (maximum output)</p>
+          <div class="text-3xl font-bold text-dark mb-1">[$ PRICE]<span class="text-lg font-normal text-gray-500">/cleaning</span></div>
+          <ul class="text-sm text-gray-600 space-y-2 mt-4">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> 25% off regular price</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Priority scheduling</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Free critter inspections</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Annual efficiency report</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bird Proofing Add-on -->
+      <div class="bg-dark rounded-xl p-8 text-center text-white max-w-4xl mx-auto">
+        <h3 class="text-2xl font-bold mb-2">Bird Proofing Add-On</h3>
+        <p class="text-gray-300 mb-4">Protect your panels from pigeons and critters with our mesh guard system.</p>
+        <div class="text-3xl font-bold text-primary mb-2">[$ PRICE]<span class="text-lg font-normal text-gray-400"> per panel</span></div>
+        <p class="text-gray-400 text-sm">10-year material guarantee included</p>
+        <a href="/services/bird-proofing/" class="inline-block mt-4 bg-primary hover:bg-primary-dark text-dark font-bold px-6 py-3 rounded-lg transition-colors">Learn More</a>
+      </div>
+    </div>
+  </section>
+  <CTASection />
+</BaseLayout>

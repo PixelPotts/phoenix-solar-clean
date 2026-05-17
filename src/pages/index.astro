@@ -1,17 +1,66 @@
 ---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/Hero.astro';
+import TrustBar from '@/components/TrustBar.astro';
+import ServiceCard from '@/components/ServiceCard.astro';
+import HowItWorks from '@/components/HowItWorks.astro';
+import BeforeAfter from '@/components/BeforeAfter.astro';
+import TestimonialSlider from '@/components/TestimonialSlider.astro';
+import ServiceAreaMap from '@/components/ServiceAreaMap.astro';
+import CTASection from '@/components/CTASection.astro';
+import QuoteForm from '@/components/QuoteForm.astro';
+import services from '@/data/services.json';
+import business from '@/data/business.json';
 
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": business.name,
+  "image": "/og-default.jpg",
+  "telephone": business.phone,
+  "email": business.email,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": business.address.street,
+    "addressLocality": business.address.city,
+    "addressRegion": business.address.state,
+    "postalCode": business.address.zip,
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": business.stats.googleRating,
+    "reviewCount": "200"
+  },
+  "areaServed": ["Phoenix", "Scottsdale", "Mesa", "Chandler", "Gilbert", "Tempe"],
+  "priceRange": "$$"
+});
 ---
+<BaseLayout
+  title="Solar Panel Cleaning Phoenix AZ | Desert Sun Solar Care"
+  description="Professional solar panel cleaning in Phoenix metro. Restore up to 30% lost energy output. Licensed & insured. Free quotes. Call (602) 555-0123."
+  schema={schema}
+>
+  <Hero />
+  <TrustBar />
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+  <!-- Services Grid -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-dark mb-4">Our Services</h2>
+      <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Everything you need to keep your solar investment producing at peak capacity.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {services.map(service => (
+          <ServiceCard title={service.title} description={service.description} icon={service.icon} link={service.slug} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <HowItWorks />
+  <BeforeAfter />
+  <TestimonialSlider />
+  <ServiceAreaMap />
+  <QuoteForm />
+  <CTASection />
+</BaseLayout>

@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CTASection from '@/components/CTASection.astro';
+import TrustBar from '@/components/TrustBar.astro';
+import QuoteForm from '@/components/QuoteForm.astro';
+import business from '@/data/business.json';
+
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Solar Panel Cleaning in Gilbert, AZ",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Desert Sun Solar Care"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Gilbert",
+    "containedInPlace": { "@type": "State", "name": "Arizona" }
+  }
+});
+---
+<BaseLayout
+  title="Solar Panel Cleaning in Gilbert, AZ | Desert Sun Solar Care"
+  description="Professional solar panel cleaning in Gilbert, AZ. Keep your panels producing at peak capacity with regular cleaning."
+  schema={schema}
+>
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">Solar Panel Cleaning in Gilbert, AZ</h1>
+      <p class="text-xl text-gray-600 mb-8">Gilbert's rapid growth has made it one of the Valley's top solar markets. New homes with modern panel systems still need regular maintenance to combat Arizona's relentless dust and debris. Our Gilbert crews are fast, professional, and deliver visible results you can measure on your energy bill.</p>
+
+      <div class="bg-light rounded-xl p-6 border border-amber-100 mb-8">
+        <h2 class="text-xl font-bold text-dark mb-3">Areas We Cover in Gilbert</h2>
+        <p class="text-gray-600 mb-2">From Gilbert Heritage District to Power Ranch, Agritopia to Lyons Gate</p>
+        <p class="text-sm text-gray-500">Zip codes served: 85233, 85234, 85295, 85296, 85297, 85298</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Our Gilbert Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <a href="/services/solar-panel-cleaning/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Panel Cleaning</h3>
+          <p class="text-sm text-gray-600">Professional cleaning for Gilbert homes</p>
+        </a>
+        <a href="/services/bird-proofing/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Bird Proofing</h3>
+          <p class="text-sm text-gray-600">Pigeon guard installation in Gilbert</p>
+        </a>
+        <a href="/services/maintenance-plans/" class="bg-white border border-gray-100 rounded-lg p-4 hover:border-primary transition-colors">
+          <h3 class="font-bold text-dark mb-1">Maintenance Plans</h3>
+          <p class="text-sm text-gray-600">Scheduled service for Gilbert residents</p>
+        </a>
+      </div>
+
+      <h2 class="text-2xl font-bold text-dark mb-4">Why Gilbert Homeowners Choose Us</h2>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Local crews who know Gilbert neighborhoods</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Same-day or next-day availability</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Licensed, bonded & insured</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>4.9★ Google rating from Gilbert customers</span></li>
+        <li class="flex items-start gap-2"><span class="text-accent font-bold">✓</span> <span>Free quotes with no obligation</span></li>
+      </ul>
+    </div>
+  </section>
+  <TrustBar />
+  <QuoteForm heading="Get a Free Quote in Gilbert" />
+  <CTASection />
+</BaseLayout>
